@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: MusicFinder-Bot
+telegram:
+  bot:
+    token: 8232822638:AAF0NoILH0FMBHmSkwrtkl4_sGjW8sTaacM
+    username: https://t.me/yourPlaylistdownloader_bot
+  api:
+    base: https://api.telegram.org
+server:
+  port: 8080
